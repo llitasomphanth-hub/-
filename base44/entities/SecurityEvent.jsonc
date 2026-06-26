@@ -1,0 +1,45 @@
+{
+  "name": "SecurityEvent",
+  "type": "object",
+  "properties": {
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "login_attempt",
+        "suspicious_activity",
+        "session_revoked",
+        "ip_whitelisted",
+        "account_locked"
+      ],
+      "default": "login_attempt"
+    },
+    "member_id": {
+      "type": "string"
+    },
+    "admin_id": {
+      "type": "string"
+    },
+    "actor_name": {
+      "type": "string"
+    },
+    "ip_address": {
+      "type": "string"
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "success",
+        "blocked",
+        "flagged"
+      ],
+      "default": "success"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_type",
+    "outcome"
+  ]
+}

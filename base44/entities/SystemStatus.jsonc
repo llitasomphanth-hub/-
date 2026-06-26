@@ -1,0 +1,38 @@
+{
+  "name": "SystemStatus",
+  "type": "object",
+  "properties": {
+    "component": {
+      "type": "string",
+      "enum": [
+        "api",
+        "database",
+        "payment_gateway",
+        "bot",
+        "auth_service",
+        "cdn"
+      ],
+      "default": "api"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "healthy",
+        "degraded",
+        "down"
+      ],
+      "default": "healthy"
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "component",
+    "status"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Alert",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "system",
+        "payment",
+        "security",
+        "task"
+      ],
+      "default": "system"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "api",
+        "database",
+        "payment",
+        "bot",
+        "system",
+        "manual"
+      ],
+      "default": "system"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "critical",
+        "warning",
+        "info"
+      ],
+      "default": "info"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "handled",
+        "dismissed",
+        "escalated"
+      ],
+      "default": "active"
+    },
+    "is_read": {
+      "type": "boolean",
+      "default": false
+    },
+    "assigned_to": {
+      "type": "string"
+    },
+    "admin_note": {
+      "type": "string"
+    },
+    "handled_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "handled_by": {
+      "type": "string"
+    },
+    "ref_key": {
+      "type": "string"
+    },
+    "payment_ref": {
+      "type": "string"
+    },
+    "voucher_ref": {
+      "type": "string"
+    },
+    "transaction_id": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "failure_count": {
+      "type": "number",
+      "default": 1
+    },
+    "attempt_count": {
+      "type": "number",
+      "default": 1
+    },
+    "retry_count": {
+      "type": "number",
+      "default": 0
+    },
+    "current_status": {
+      "type": "string"
+    },
+    "next_action": {
+      "type": "string"
+    },
+    "fix_status": {
+      "type": "string",
+      "enum": [
+        "unchecked",
+        "investigating",
+        "fixed",
+        "cannot_reproduce",
+        "ignored"
+      ],
+      "default": "unchecked"
+    },
+    "fix_summary": {
+      "type": "string"
+    },
+    "source_table": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "route": {
+      "type": "string"
+    },
+    "context": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "severity"
+  ]
+}

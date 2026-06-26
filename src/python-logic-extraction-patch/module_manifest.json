@@ -1,0 +1,22 @@
+{
+  "source_directory": "papxnz_web รวมไฟล์เว็บล่าสุด",
+  "target_directory": "papxnz_logic_split",
+  "commit": "fabd94da521eba31fc79b83fc3ed9819af710117",
+  "modules": [
+    { "source": "db_logic.py", "target": "core/db_logic.py", "domain": "core" },
+    { "source": "auth_logic.py", "target": "auth/auth_logic.py", "domain": "auth" },
+    { "source": "finance_logic.py", "target": "finance/finance_logic.py", "domain": "finance" },
+    { "source": "alert_logic.py", "target": "alerts/alert_logic.py", "domain": "alerts" },
+    { "source": "decision_api.py", "target": "payments/decision_api.py", "domain": "payments" },
+    { "source": "payment_confirm_v.py", "target": "payments/payment_confirm_v.py", "domain": "payments" },
+    { "source": "package_config.py", "target": "packages/package_config.py", "domain": "packages" },
+    { "source": "packages_v.py", "target": "packages/packages_v.py", "domain": "packages" },
+    { "source": "bot.py", "target": "bot/bot.py", "domain": "bot" },
+    { "source": "send_buttons_module.py", "target": "bot/send_buttons_module.py", "domain": "bot" },
+    { "source": "random_game.py", "target": "bot/random_game.py", "domain": "bot" },
+    { "source": "spam_keyword_filter.py", "target": "security/spam_keyword_filter.py", "domain": "security" },
+    { "source": "result_api.py", "target": "api/result_api.py", "domain": "api" },
+    { "source": "webapp.py", "target": "api/webapp.py", "domain": "api" },
+    { "source": "frontend_status_v.py", "target": "frontend/frontend_status_v.py", "domain": "frontend" }
+  ]
+}

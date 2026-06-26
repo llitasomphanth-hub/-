@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 220 13% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 18%;
+    --primary: 220 70% 64%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 9% 94%;
+    --secondary-foreground: 220 13% 30%;
+    --muted: 220 9% 95%;
+    --muted-foreground: 220 9% 52%;
+    --accent: 220 9% 94%;
+    --accent-foreground: 220 13% 18%;
+    --destructive: 0 65% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 220 70% 64%;
+    --radius: 0.5rem;
+
+    --font-heading: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Custom semantic tokens */
+    --surface: 220 9% 96%;
+    --surface-border: 220 13% 91%;
+
+    /* Status colors */
+    --status-healthy: 145 44% 48%;
+    --status-warning: 28 78% 58%;
+    --status-critical: 0 65% 60%;
+    --status-info: 220 70% 64%;
+
+    /* VIP gold */
+    --gold: 38 62% 55%;
+
+    --sidebar-background: 220 16% 99%;
+    --sidebar-foreground: 220 13% 30%;
+    --sidebar-primary: 220 70% 64%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 9% 95%;
+    --sidebar-accent-foreground: 220 13% 18%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 220 70% 64%;
+
+    --chart-1: 220 70% 64%;
+    --chart-2: 145 44% 48%;
+    --chart-3: 38 62% 55%;
+    --chart-4: 28 78% 58%;
+    --chart-5: 0 65% 60%;
+  }
+
+  .dark {
+    --background: 220 16% 10%;
+    --foreground: 220 9% 92%;
+    --card: 220 16% 13%;
+    --card-foreground: 220 9% 92%;
+    --popover: 220 16% 13%;
+    --popover-foreground: 220 9% 92%;
+    --primary: 220 70% 64%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 220 9% 80%;
+    --muted: 220 13% 18%;
+    --muted-foreground: 220 9% 55%;
+    --accent: 220 13% 18%;
+    --accent-foreground: 220 9% 92%;
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 22%;
+    --input: 220 13% 22%;
+    --ring: 220 70% 64%;
+    --surface: 220 16% 15%;
+    --surface-border: 220 13% 22%;
+    --sidebar-background: 220 16% 8%;
+    --sidebar-foreground: 220 9% 80%;
+    --sidebar-primary: 220 70% 64%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 13% 18%;
+    --sidebar-accent-foreground: 220 9% 92%;
+    --sidebar-border: 220 13% 18%;
+    --sidebar-ring: 220 70% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+  }
+}

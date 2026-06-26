@@ -1,0 +1,47 @@
+{
+  "name": "Log",
+  "type": "object",
+  "properties": {
+    "actor_id": {
+      "type": "string"
+    },
+    "actor_name": {
+      "type": "string"
+    },
+    "actor_role": {
+      "type": "string",
+      "enum": [
+        "super_admin",
+        "staff_admin",
+        "read_only",
+        "system"
+      ]
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "create",
+        "update",
+        "delete",
+        "login",
+        "logout",
+        "view",
+        "export",
+        "system"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "entity_type": {
+      "type": "string"
+    },
+    "entity_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_type",
+    "description"
+  ]
+}
